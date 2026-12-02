@@ -1,6 +1,6 @@
 # 2. 各技术学习路线（Roadmaps）
 
-**贡献者**：@KandS
+**贡献者**：@KandS、@fendouai
 
 > 每条路线 = 前置要求 → 4–8 周分周计划 → 里程碑 → 作业与验收 → 延伸阅读
 
@@ -234,6 +234,7 @@
   - **工具**：
     - [Hugging Face Transformers](https://huggingface.co/)：用于加载和微调大型视觉-语言模型
     - [RoboMimic](https://github.com/ARISE-Initiative/robomimic.git)：模仿学习库
+  - **资源索引**：[BotsTest](https://botstest.com/) 可按任务查找 VLA 模型、机器人学习数据集与评测基准，适合作为延伸阅读的检索入口。
 
 ---
 
